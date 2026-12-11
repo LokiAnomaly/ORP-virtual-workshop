@@ -1,0 +1,37 @@
+name: Prototype task
+description: Track a bounded implementation task
+title: "[PROTOTYPE] "
+labels: ["prototype"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: In scope / out of scope
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe observable pass/fail conditions.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Current evidence status
+      options:
+        - PROPOSED
+        - EXPERIMENTAL
+        - IMPLEMENTED
+        - VERIFIED
+        - UNKNOWN
+        - DEGRADED
+    validations:
+      required: true
