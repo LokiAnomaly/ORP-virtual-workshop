@@ -1,7 +1,7 @@
 # ORP Δ — Virtual Workshop
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LokiAnomaly/ORP/main/Docs/banner.webp" alt="ORP Δ — Chaos & Entropy Research Department banner" width="100%">
+  <img src="assets/orp-workshop-banner.svg" alt="ORP Δ — Virtual Workshop banner" width="100%">
 </p>
 
 <p align="center">
