@@ -731,10 +731,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }()); /* end initTelemetryHUD IIFE */
 
 
-  /* ── Boot: run logo injection ───────────────────────────── */
-  /* initLogoMark is async (fetch). Runs after DOMContentLoaded
-     (we're already inside the DOMContentLoaded handler). */
-  initLogoMark();
+  /* Navigation logo is embedded inline in index.html.
+     No runtime sprite fetch is required. */
 
   /* ── Global env_ settings hydration (all pages) ────────────
      settings.html applies env_ values locally via inline JS, but
