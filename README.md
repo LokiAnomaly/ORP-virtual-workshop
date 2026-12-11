@@ -1,6 +1,6 @@
 # ORP Δ — Virtual Workshop
 
-<p align="center"><a href="https://lokianomaly.github.io/ORP-virtual-workshop/"><strong>OPEN PROJECT WEBSITE ↗</strong></a></p>
+<p align="center"><strong>PROJECT WEBSITE SOURCE</strong> · <a href="index.html">Open landing-page source</a> · GitHub Pages deployment pending configuration
 
 <p align="center">
   <img src="assets/Sigil.svg" alt="ORP Δ Entropia Sigil" width="180">
@@ -83,7 +83,7 @@ The [Unity build sheet](docs/prototype/UNITY-BUILD-SHEET.md) describes the platf
 
 This project is not affiliated with or endorsed by VRChat, its platform operators, hardware vendors or training institutions. Platform APIs and SDK behavior may change. Compatibility claims must name the tested SDK, client, hardware and test conditions.
 
-The repository contains documentation, a visual identity baseline and an unverified local Unity source scaffold. It does not contain a complete Unity project, a production-ready simulator, a working VRChat integration, certified training content or validated assessment instruments.
+The repository contains documentation, the ORP-native website source and an unverified local Unity source scaffold. The website deployment workflow is present, but GitHub Pages is not yet configured for this repository. It does not contain a complete Unity project, a production-ready simulator, a working VRChat integration, certified training content or validated assessment instruments.
 
 ## ORP Δ
 
