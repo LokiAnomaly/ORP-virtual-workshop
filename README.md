@@ -1,7 +1,11 @@
 # ORP Δ — Virtual Workshop
 
 <p align="center">
-  <strong>ORP Δ / GROUNDED SYSTEMS</strong><br>
+  <img src="branding/assets/virtual-workshop-banner.svg" alt="ORP Delta Virtual Workshop banner" width="100%">
+</p>
+
+<p align="center">
+  <strong>MODE: GROUNDED</strong><br>
   <em>Applied systems. Shared interaction. Verifiable competence.</em>
 </p>
 
@@ -13,15 +17,16 @@ It is organized under the ORP Δ engineering framework. The framework governs ho
 
 ## Project status
 
-**Stage:** Concept and prototype specification  
-**Implementation status:** No working Unity implementation is claimed by this repository yet.
+**Stage:** Prototype foundation  
+**Implementation status:** A local Unity C# source scaffold is committed, but it has not yet been compiled or run in Unity. No working VRChat integration or multiplayer simulation is claimed.
 
 | Area | Status | Meaning |
 |---|---|---|
 | Product concept | PROPOSED | Scope and intended use are described |
-| Avatar-synchronized equipment | EXPERIMENTAL | Feasibility requires prototype testing |
+| Avatar-synchronized equipment | EXPERIMENTAL | Feasibility requires platform testing |
 | VRChat tracking integration | EXPERIMENTAL | Platform behavior and constraints must be verified |
-| Shared workpiece simulation | PROPOSED | Architecture and authority model remain to be implemented |
+| Local tool/contact source scaffold | EXPERIMENTAL | Code committed; Unity compilation and runtime tests pending |
+| Shared multiplayer simulation | PROPOSED | Network authority and replication remain to be implemented |
 | Training assessment | PROPOSED | Validity requires comparison with real-world performance |
 
 See [evidence statuses](docs/STATUS.md) before interpreting project claims.
@@ -42,35 +47,39 @@ The initial example is an electronics workshop: a learner handles a virtual sold
 
 ## Initial prototype target
 
-A small multiplayer PCB soldering exercise:
+A small electronics exercise progressing toward multiplayer PCB soldering:
 
 - One compatible test avatar with a tool mount and soldering-iron visual.
-- A virtual PCB with identifiable pads and task state.
-- A simple contact/interaction experiment.
-- Two-client observation of local and remote behavior.
+- A local Unity test scene with a tool-tip trigger and simple PCB pads.
+- Two-client observation of local and remote behavior in a later VRChat integration stage.
 - Instructor observation and feedback.
 - Logging of test conditions, limitations and failures.
 - A later comparison against a physical PCB exercise.
 
-The detailed build specification is in [the Unity prototype guide](docs/prototype/UNITY-BUILD-SHEET.md).
+The [Unity build sheet](docs/prototype/UNITY-BUILD-SHEET.md) describes the platform experiment. The [local Unity prototype guide](docs/prototype/LOCAL-UNITY-PROTOTYPE.md) describes the committed source scaffold and its limits.
 
 ## Repository map
 
 - [ORP Δ framework](ORP-DELTA.md) — governance and evidence principles.
 - [Project vision](docs/vision/PROJECT-VISION.md) — problem, users and intended outcomes.
-- [Architecture](docs/architecture/OVERVIEW.md) — system boundaries and responsibilities.
+- [Architecture overview](docs/architecture/OVERVIEW.md) — system boundaries and responsibilities.
+- [System boundary diagram](docs/architecture/SYSTEM-BOUNDARIES.md) — separation of avatar, tracking, world and simulation.
+- [Architecture decisions](docs/architecture/DECISIONS.md) — recorded decisions and rationale.
 - [Tracking experiments](docs/tracking/README.md) — tracking paths and open questions.
 - [Simulation](docs/simulation/README.md) — workpiece state and authority.
-- [Prototype build sheet](docs/prototype/UNITY-BUILD-SHEET.md) — initial Unity experiment.
+- [Unity build sheet](docs/prototype/UNITY-BUILD-SHEET.md) — initial VRChat experiment.
+- [Local Unity prototype](docs/prototype/LOCAL-UNITY-PROTOTYPE.md) — source scaffold and first verification gate.
+- [Roadmap](docs/ROADMAP.md) — staged development milestones.
 - [Testing plan](docs/testing/TEST-PLAN.md) — verification approach.
 - [Evidence statuses](docs/STATUS.md) — how claims are classified.
+- [Brand style guide](branding/STYLE-GUIDE.md) — identity rules and assets.
 - [Contributing](CONTRIBUTING.md) — how to submit changes and experiments.
 
 ## Current constraints
 
 This project is not affiliated with or endorsed by VRChat, its platform operators, hardware vendors or training institutions. Platform APIs and SDK behavior may change. Compatibility claims must name the tested SDK, client, hardware and test conditions.
 
-The repository currently contains documentation and specifications. It does not contain a finished Unity project, a production-ready simulator, certified training content or validated assessment instruments.
+The repository contains documentation, a visual identity baseline and an unverified local Unity source scaffold. It does not contain a complete Unity project, a production-ready simulator, a working VRChat integration, certified training content or validated assessment instruments.
 
 ## ORP Δ
 
