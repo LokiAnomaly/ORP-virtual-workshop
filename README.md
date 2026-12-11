@@ -1,7 +1,9 @@
 # ORP Δ — Virtual Workshop
 
+<p align="center"><a href="https://lokianomaly.github.io/ORP-virtual-workshop/"><strong>OPEN PROJECT WEBSITE ↗</strong></a></p>
+
 <p align="center">
-  <img src="branding/assets/virtual-workshop-banner.svg" alt="ORP Delta Virtual Workshop banner" width="100%">
+  <img src="assets/Sigil.svg" alt="ORP Δ Entropia Sigil" width="180">
 </p>
 
 <p align="center">
@@ -72,7 +74,9 @@ The [Unity build sheet](docs/prototype/UNITY-BUILD-SHEET.md) describes the platf
 - [Roadmap](docs/ROADMAP.md) — staged development milestones.
 - [Testing plan](docs/testing/TEST-PLAN.md) — verification approach.
 - [Evidence statuses](docs/STATUS.md) — how claims are classified.
-- [Brand style guide](branding/STYLE-GUIDE.md) — identity rules and assets.
+- [Brand style guide](branding/STYLE-GUIDE.md) — ORP visual language and attribution.
+- [Project website](index.html) — ORP-branded Virtual Workshop landing page.
+- [Licensing](Licensing/README.md) — GPL-3.0 code, CC BY-SA visuals and DAL-1.0 provenance.
 - [Contributing](CONTRIBUTING.md) — how to submit changes and experiments.
 
 ## Current constraints
