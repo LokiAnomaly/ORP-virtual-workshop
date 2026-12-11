@@ -1,32 +1,29 @@
-# ORP Δ / Virtual Workshop — visual style guide
+# ORP Δ / Virtual Workshop — identity guide
 
-## Identity hierarchy
+## Source identity
 
-- **ORP Δ** is the framework and engineering governance identity.
-- **Virtual Workshop** is the product and applied prototype.
-- **Chaos & Entropy Research Department / ENTROPIA** is the research identity.
+Virtual Workshop is an ORP Δ applied-systems project. The primary identity is inherited from the actual ORP website and its shared visual system, not a separately invented logo family.
 
-## Core visual language
+**Upstream source:** https://github.com/LokiAnomaly/ORP
 
-- Background: deep navy and charcoal (`#0A111C`, `#142437`).
-- Primary text: pale neutral (`#F3F5F7`).
-- Secondary text: cool grey-blue (`#C8D6E2`).
-- Accent: restrained gold (`#D6A53C`, `#F6DF9E`).
-- Optional technical accent: muted cyan-blue (`#23618A`).
+## Reused upstream assets
 
-## Typography
+- `assets/Sigil.svg` — original ORP Entropia sigil.
+- `assets/favicon.svg` — original ORP favicon.
+- `assets/css/style.css` — ORP website shared stylesheet.
+- `assets/css/entropia-sigil.css` and `assets/js/entropia-sigil.js` — original animated sigil implementation.
 
-Use a clean sans-serif family. Keep titles readable and avoid condensed microtext. Prefer sentence case for explanatory copy and uppercase only for short system labels.
+The Virtual Workshop landing page uses the upstream font pairing (Oxanium + Space Grotesk), dark graphite background, red/orange signal accents, cyan telemetry accent, grid atmosphere, glow, resonance ring, glyph layer, badges, cards and terminal-like panels.
 
-## Composition
+## Project-specific adaptations
 
-- Strong hierarchy: framework mark → product name → concise purpose.
-- Use generous negative space and a small number of technical motifs.
-- Favor real diagrams and measured data over decorative pseudo-interfaces.
-- No fake QR codes, fabricated telemetry, invented status indicators or unreadable microtext.
-- Do not use the visual identity to imply implementation or verification.
+- Keep ORP Δ as framework/governance identity.
+- Keep Virtual Workshop as product identity.
+- Use the original Entropia sigil as the central identity mark.
+- Preserve the original ORP visual language; do not replace it with generic gold/blue corporate branding.
+- Clearly label prototype and evidence states. Visual polish must not imply implementation status.
+- Avoid fabricated telemetry, fake QR patterns and decorative pseudo-data.
 
-## Assets
+## License and provenance
 
-- `assets/orp-delta-mark.svg` — vector mark.
-- `assets/virtual-workshop-banner.svg` — repository banner.
+ORP-derived visual assets and website visual adaptations are attributed to Laurentius Maximus / ORP Δ and covered by the repository's CC BY-SA 4.0 visual-asset domain. See `Licensing/`.
