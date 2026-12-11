@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">ORP Delta mark</title>
+  <desc id="desc">A geometric triangular knot mark in gold, representing grounded structure and recoverable systems.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a3"/>
+      <stop offset=".48" stop-color="#d9a83d"/>
+      <stop offset="1" stop-color="#8f6422"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 34 478 438H34L256 34Zm0 66L90 397h332L256 100Z" fill="url(#gold)" fill-rule="evenodd"/>
+  <path d="M256 190 365 390H147l109-200Zm0 74-46 84h92l-46-84Z" fill="#101a27" fill-rule="evenodd"/>
+  <path d="M256 34v66M34 438l56-41m332 41-56-41" fill="none" stroke="#fff0c7" stroke-opacity=".7" stroke-width="5"/>
+</svg>
