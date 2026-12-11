@@ -1,0 +1,47 @@
+name: Experiment report
+description: Record a reproducible technical experiment
+title: "[EXPERIMENT] "
+labels: ["experiment"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question and hypothesis
+      description: What are you testing, and what do you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Hardware, Unity, SDK, client versions, avatar/world revision and network conditions.
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Procedure
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Observations and evidence
+      description: Separate direct observations from interpretation. Link logs or media where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Failures, limitations and confounders
+  - type: dropdown
+    id: status
+    attributes:
+      label: Evidence status
+      options:
+        - EXPERIMENTAL
+        - PROPOSED
+        - UNKNOWN
+        - DEGRADED
+    validations:
+      required: true
